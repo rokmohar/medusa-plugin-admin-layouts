@@ -4,6 +4,15 @@ All notable changes to this project are documented in this file. The format is b
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.3.0] - 2026-12-21
+
+### Changed
+
+- Requires Medusa 2.25: peer dependencies `@medusajs/admin-sdk`, `@medusajs/framework`, `@medusajs/js-sdk` and
+  `@medusajs/medusa` move to `~2.25.0`.
+- Section catalog regenerated from Medusa 2.25.1. Its pages and section ids are the same as in 2.23.0.
+- Development dependencies updated to their latest versions compatible with Medusa 2.25, including awilix 14.
+
 ## [0.2.0] - 2026-11-24
 
 ### Added
